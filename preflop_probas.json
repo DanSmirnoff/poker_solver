@@ -1,0 +1,9981 @@
+{
+  "UTG-RFI": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(1, 1, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(0, 0, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    }
+  },
+  "MP-RFI": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    }
+  },
+  "CO-RFI": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    }
+  },
+  "BTN-RFI": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 1, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "SB-RFI": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "MP-ISO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "CO-ISO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "BTN-ISO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "SB-ISO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "BB-ISO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "SB-vs-open-UTG": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "SB-vs-open-MP": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "SB-vs-open-CO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "SB-vs-open-BTN": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-open-UTG": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-open-MP": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-open-CO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-open-SB": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(1, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-open-BTN": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 0, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-4bet-UTG": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-4bet-MP": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-4bet-CO": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-4bet-SB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BB-vs-4bet-BTN": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BTN-vs-open-UTG": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(3, 3, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    }
+  },
+  "BTN-vs-open-MP": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    }
+  },
+  "BTN-vs-open-CO": {
+    "(12, 12, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(6, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(5, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(4, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 1.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    }
+  },
+  "UTG-vs-3bet-SB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "UTG-vs-3bet-BB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "MP-vs-3bet-SB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "MP-vs-3bet-BB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "CO-vs-3bet-SB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "CO-vs-3bet-BB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BTN-vs-3bet-SB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 0, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 4, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "BTN-vs-3bet-BB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 0, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 4, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "UTG-vs-3bet-MP": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "UTG-vs-3bet-CO": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "UTG-vs-3bet-BTN": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "MP-vs-3bet-CO": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "MP-vs-3bet-BTN": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "CO-vs-3bet-BTN": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 3, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 2, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  },
+  "SB-vs-3bet-BB": {
+    "(12, 12, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, True)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(12, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(11, 11, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(10, 10, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(9, 9, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(8, 8, False)": {
+      "raise": 0.0,
+      "call": 0.0,
+      "fold": 0.0
+    },
+    "(7, 7, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 6, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(6, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 5, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(5, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 4, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(4, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 3, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(3, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(2, 2, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(1, 1, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(0, 0, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 9, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 8, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 4, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(12, 3, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 2, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 1, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(12, 0, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 10, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 10, False)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(11, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 9, False)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(11, 4, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 9, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(10, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(9, 8, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(9, 6, True)": {
+      "raise": 0.5,
+      "call": 0.0,
+      "fold": 0.5
+    },
+    "(8, 7, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(8, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 6, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    },
+    "(7, 5, True)": {
+      "raise": 0.0,
+      "call": 1.0,
+      "fold": 0.0
+    }
+  }
+}
